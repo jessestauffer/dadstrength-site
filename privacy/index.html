@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!-- Draft for the owner's review. This is not legal advice. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — DadStrength</title>
+  <meta name="description" content="DadStrength Privacy Policy: what we collect, how it is stored in Supabase, and how you can export or delete your data.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="wrap">
+  <header class="site">
+    <a class="brand" href="../">DadStrength</a>
+    <nav>
+      <a href="../terms/">Terms</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </header>
+
+    <p class="kicker">Legal</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: December 4, 2026. This policy describes how Rooftop Labs, LLC (“Rooftop Labs,” “we,” “us,” or “our”) handles information in the DadStrength app. It should be read with our <a href="../terms/">Terms of Service</a>.</p>
+
+    <h2>1. A short summary</h2>
+    <p>You can use DadStrength without an account. If you choose “Skip, keep on this device,” your plan, workouts, body-weight log, and progress photos stay on that device only, unless you later sign in or export them.</p>
+    <p>If you sign in, that information is also stored in your private account with our backend provider, Supabase, in the United States (US East). We do not sell your personal information, we do not show third-party ads, and we do not use your data for advertising tracking.</p>
+
+    <h2>2. Who this policy covers</h2>
+    <p>This policy covers the DadStrength iOS app and this website. DadStrength is intended only for adults 18 or older.</p>
+
+    <h2>3. Information we collect</h2>
+    <p>What we have depends on how you use the app.</p>
+    <p><strong>If you skip sign-in.</strong> The app stores your information on your device only. That typically includes your profile and plan settings, workout logs, body-weight and related body-log entries, progress photos, and preferences (including exercise likes and dislikes and widget settings). We do not receive a copy in the cloud unless you later sign in or you send us something directly (for example, by email).</p>
+    <p><strong>If you sign in.</strong> We also process:</p>
+    <ul>
+      <li><strong>Account identifiers.</strong> An email address and a user ID. If you use Sign in with Apple, Apple may share your name and email, or a private relay email if you choose Hide My Email. If you use email sign-in, we store the email address you provide.</li>
+      <li><strong>Fitness and workout data.</strong> Your plan, equipment and schedule, logged sets and workouts, exercise preferences, and related progression information.</li>
+      <li><strong>Body and progress data.</strong> Body weight and other body-log entries you choose to record, and optional progress photos.</li>
+      <li><strong>Settings and use of the app.</strong> Units, reminders you enable, and similar preferences, plus information needed to sync and to keep the service working.</li>
+    </ul>
+    <p><strong>Purchases.</strong> Subscriptions are processed by Apple. We (and our paywall provider, Superwall) receive the information needed to know whether you have an active subscription and to restore purchases — for example, purchase events, subscription status, and device identifiers. After you sign in, we pass your DadStrength user ID to Superwall and to StoreKit so a purchase can be associated with your account across devices. We do not receive your full payment-card number. Restore Purchases works without an account.</p>
+    <p><strong>Permissions.</strong> If you add progress photos, the app will ask for camera or photo-library access at the moment you capture or choose a photo, and only for that purpose. Photos are never saved to your device’s Photos library unless you choose to. If you turn on workout reminders, the app asks for notification permission and can send local reminders on your device. Those reminders are not used to send marketing messages from our servers.</p>
+    <p><strong>Widgets.</strong> Optional iOS widgets (This week, and Weight trend) read a local snapshot on your device. They do not use the network. They can display plan and weight-trend information on your Home Screen and Lock Screen. You can hide the numbers on the Weight trend widget in Settings so only the chart is shown.</p>
+    <p>We do not use iCloud to store DadStrength account, workout, or photo data.</p>
+
+    <h2>4. How we use information</h2>
+    <p>We use this information to:</p>
+    <ul>
+      <li>Provide the app: build and update your plan, log workouts, show progress, sync across your devices if you sign in, and present widgets you add.</li>
+      <li>Create and maintain your account, authenticate you, and keep data secure.</li>
+      <li>Process and restore subscriptions and manage access when a subscription is active or has lapsed.</li>
+      <li>Respond to you if you contact us, and to honor export and deletion requests.</li>
+      <li>Improve the product, fix bugs, and meet legal obligations.</li>
+    </ul>
+    <p>We do not use your fitness, health, or photo data to advertise to you, and we do not sell it.</p>
+
+    <h2>5. How and where it is stored</h2>
+    <p>The app is offline-first: it reads and writes on your device first.</p>
+    <p>If you sign in, data syncs to Supabase, hosted in US East (United States). Structured data (account, plan, workouts, body log, and similar records) is stored in a Postgres database with row-level security so that a signed-in user can access only their own rows. Progress photos are stored in a private bucket, not a public one, and are retrieved with short-lived signed URLs. Photos are never made public and are never sent to analytics.</p>
+    <p>If the same account is used on more than one device, conflicts are resolved last-write-wins per record.</p>
+    <p>If you skip sign-in, there is no cloud copy in your DadStrength account. You can lose that data if the device is lost or the app is deleted, unless a backup of the device includes the app, or you export your data first.</p>
+
+    <h2>6. Third parties</h2>
+    <p>We share information with service providers only as needed to operate DadStrength:</p>
+    <ul>
+      <li><strong>Supabase.</strong> Account authentication, database, and private photo storage, in US East, as described above.</li>
+      <li><strong>Apple.</strong> App distribution, in-app purchases, Sign in with Apple, and related system services. Apple processes those under Apple’s terms and privacy policy.</li>
+      <li><strong>Superwall.</strong> Paywall presentation and subscription status. Superwall may receive purchase events, device identifiers, and, after you sign in, your user ID. Superwall is not used to show third-party advertisements.</li>
+    </ul>
+    <p>We do not share your information with advertisers, and we do not use advertising or cross-app tracking SDKs.</p>
+
+    <h2>7. Analytics</h2>
+    <p>A general product-analytics provider has not been chosen. The product may later use a privacy-friendly analytics service (for example, PostHog) solely to understand how the app is used and to improve it. If that is added, events would be anonymous and bucketed. They would not include photos, body-weight values, notes, email addresses, free-text content, or a raw user ID.</p>
+    <p>Until a provider is added, we do not send those product-analytics events to a third-party analytics service. Superwall’s paywall and purchase data, described above, is separate from that product-analytics question and may be processed whenever the paywall is in use.</p>
+
+    <h2>8. We do not sell data or use it for ads tracking</h2>
+    <p>We do not sell your personal information. We do not share it for cross-context behavioral advertising. We do not use your information to track you across other companies’ apps or websites for advertising.</p>
+
+    <h2>9. Data export</h2>
+    <p>You can export your data from Settings in the app. The export is a JSON file of your records plus your progress photos. Export remains available if your subscription has lapsed.</p>
+
+    <h2>10. Account deletion and local deletion</h2>
+    <p>You can delete your account in the app (Settings &gt; Account &gt; Delete account). Confirming deletion deletes the Supabase user, all of that user’s cloud rows, and the photo folder in private storage. After that, the app can keep working with whatever data remains on the device. Deleting your account does not cancel your Apple subscription; you must cancel in Apple Settings (Settings &gt; [your name] &gt; Subscriptions) to stop renewal.</p>
+    <p>You can also delete all local data and photos on this device from Settings &gt; Data. Deleting the app removes local data on that device. Cloud data remains until you delete the account.</p>
+    <p>If you want help with deletion, email <a href="mailto:jessestauffer94+dadstrength@gmail.com">jessestauffer94+dadstrength@gmail.com</a>.</p>
+
+    <h2>11. Retention</h2>
+    <p>If you have an account, we keep the information in that account until you delete the account, or until we no longer need it to provide the service or to meet a legal obligation. Local data remains on your device until you delete it, delete the app, or clear it in Settings. Backup copies of our systems may persist for a short time before they are deleted in the ordinary backup cycle.</p>
+
+    <h2>12. Children</h2>
+    <p>DadStrength is not directed to children, and we do not knowingly collect personal information from anyone under 18. If you believe a person under 18 has provided us information, contact us and we will delete it.</p>
+
+    <h2>13. Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. The updated policy will be posted at this URL with a new effective date. If a change is material, we will provide a reasonable notice (for example, in the app or by email if we have one).</p>
+
+    <h2>14. Contact</h2>
+    <p>Privacy questions and requests can be sent to <a href="mailto:jessestauffer94+dadstrength@gmail.com">jessestauffer94+dadstrength@gmail.com</a>.</p>
+    <p>Rooftop Labs, LLC<br>Texas, United States</p>
+
+    <footer class="site">
+      <p><a href="../terms/">Terms of Service</a> · <a href="../">DadStrength</a></p>
+    <p>Rooftop Labs, LLC (Texas)</p>
+    <p>Questions: <a href="mailto:jessestauffer94+dadstrength@gmail.com">jessestauffer94+dadstrength@gmail.com</a></p>
+    <p>&copy; 2026 Rooftop Labs, LLC</p>
+
+    </footer>
+  </main>
+</body>
+</html>
